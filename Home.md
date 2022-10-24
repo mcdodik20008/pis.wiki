@@ -6,6 +6,7 @@
   2. [AutoMapper](https://automapper.org/)
   3. [EntityFramework!Core!](https://learn.microsoft.com/ru-ru/ef/core/)
   4. [Newtonsoft.Json](https://www.newtonsoft.com/json)
+  5. [LINQKit](http://www.albahari.com/nutshell/predicatebuilder.aspx)
 
 ## _Соглашение по папочной структуре_.
 **domain**
