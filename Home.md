@@ -56,8 +56,8 @@ type: description - так будут выглядель большинство 
     - fix-bla-bla 
 
 ### _Типы вью_
-  - Short: примитивы или любые short
-  - Long: примитивы или любые long
+  - Short: примитивы
+  - Long: примитивы или любые short
 
 ## БД/Context
 
